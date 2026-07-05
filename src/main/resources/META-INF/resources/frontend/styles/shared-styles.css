@@ -1,0 +1,126 @@
+/* ── Forzar colores del grid sobre el tema Lumo ── */
+vaadin-grid {
+  --lumo-base-color: #0a2622;
+  --lumo-body-text-color: #ECFDF5;
+  --lumo-secondary-text-color: #A7F3D0;
+  --lumo-header-text-color: #34D399;
+  --lumo-contrast-10pct: rgba(52, 211, 153, 0.10);
+  --lumo-contrast-5pct:  rgba(52, 211, 153, 0.05);
+  background: #0a2622;
+  color: #ECFDF5;
+}
+
+vaadin-grid-cell-content {
+  color: #ECFDF5 !important;
+}
+
+vaadin-grid::part(header-cell) {
+  background: #052E2B;
+  color: #34D399 !important;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #0F766E;
+}
+
+vaadin-grid::part(row):hover {
+  background: rgba(52,211,153,0.08) !important;
+}
+
+vaadin-grid::part(even-shaded-row) {
+  background: rgba(15, 118, 110, 0.08);
+}
+
+vaadin-grid::part(cell) {
+  border-bottom: 1px solid rgba(15,118,110,0.2);
+}
+
+/* ── SideNav fix (backup por si se usa en otro lado) ── */
+vaadin-side-nav-item {
+  color: #ECFDF5 !important;
+}
+
+/* ── Select / ComboBox dropdown ── */
+vaadin-combo-box-item,
+vaadin-select-item {
+  color: #ECFDF5;
+  background: #0a2622;
+}
+
+vaadin-select-overlay,
+vaadin-combo-box-overlay {
+  background: #0a2622;
+  border: 1px solid #0F766E;
+}
+
+/* ── Input fields texto siempre blanco ── */
+vaadin-text-field input,
+vaadin-email-field input,
+vaadin-password-field input,
+vaadin-number-field input {
+  color: #ECFDF5 !important;
+}
+
+vaadin-text-field::part(label),
+vaadin-email-field::part(label),
+vaadin-password-field::part(label),
+vaadin-number-field::part(label),
+vaadin-date-picker::part(label),
+vaadin-select::part(label) {
+  color: #A7F3D0 !important;
+}
+
+/* ── ComboBox overlay: tamaño compacto, nunca pantalla completa ── */
+vaadin-combo-box-overlay {
+  background: #0a2622 !important;
+  border: 1px solid #0F766E !important;
+  border-radius: 10px !important;
+  max-height: 220px !important;
+  overflow-y: auto !important;
+}
+
+vaadin-combo-box-item {
+  color: #ECFDF5 !important;
+  background: #0a2622 !important;
+  font-size: 0.9rem !important;
+  padding: 8px 14px !important;
+}
+
+vaadin-combo-box-item:hover,
+vaadin-combo-box-item[focused] {
+  background: rgba(52,211,153,0.15) !important;
+  color: #34D399 !important;
+}
+
+/* ── Select overlay (por si queda alguno) ── */
+vaadin-select-overlay {
+  background: #0a2622 !important;
+  border: 1px solid #0F766E !important;
+  border-radius: 10px !important;
+  max-height: 220px !important;
+}
+
+vaadin-select-item {
+  color: #ECFDF5 !important;
+  background: #0a2622 !important;
+}
+
+vaadin-select-item:hover {
+  background: rgba(52,211,153,0.15) !important;
+  color: #34D399 !important;
+}
+
+/* ── ComboBox input field ── */
+vaadin-combo-box::part(input-field) {
+  background: #0d3530 !important;
+  border-color: #0F766E !important;
+  color: #ECFDF5 !important;
+}
+
+vaadin-combo-box input {
+  color: #ECFDF5 !important;
+}
+
+vaadin-combo-box::part(label) {
+  color: #A7F3D0 !important;
+}
